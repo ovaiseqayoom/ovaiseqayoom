@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Ovaise Qayoom 👋</h1>
+                                                                                           <h1 align="left">Hi, I'm Ovaise Qayoom 👋</h1>
 
 <p align="left">
   Software Engineer building web applications, backend systems, and digital experiences.
@@ -7,12 +7,12 @@
 <p align="left">
   <a href="https://kallis.in">Website</a> ·
   <a href="https://github.com/ovaiseqayoom">GitHub</a>
-</p>
+</p>                                       
 
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,mongodb,supabase,docker,aws,cloudflare&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,mongodb,sql,supabase,docker,aws,cloudflare&theme=light" />
 </p>
 
 ### Recent Project
