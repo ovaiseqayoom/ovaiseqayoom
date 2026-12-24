@@ -12,7 +12,7 @@
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,mongodb,sql,supabase,docker,aws,cloudflare&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,postgres,mongodb,mysql,supabase,docker,aws,cloudflare&theme=light" />
 </p>
 
 ### Recent Project
